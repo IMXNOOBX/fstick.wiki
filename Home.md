@@ -6,9 +6,9 @@ Welcome to the documentation for FStick - a project based on the M5StickC Plus, 
 
 ## 🚀 Quick Links
 
-- [**Bluetooth**](./BLE.md) documentation
-- [**Infra Red**](./IR.md) documentation
-- [**WiFi**](./WIFI.md) documentation
+- [**Bluetooth**](./📡-Bluetooth-Utilities) documentation
+- [**Infra Red**](./📺-IR-Controller) documentation
+- [**WiFi**](./🛰 Wifi Utilities) documentation
 
 ## 💖 Donations
 
